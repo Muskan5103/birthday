@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Countdown</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 My Event Countdown 🎉</h1>
+    <div class="form">
+      <input type="text" id="event-name" placeholder="Enter event name" />
+      <input type="date" id="event-date" />
+      <button onclick="startCountdown()">Start Countdown</button>
+    </div>
+
+    <div id="countdown-section" class="hidden">
+      <h2>Countdown to: <span id="event-title"></span></h2>
+      <div class="countdown">
+        <div><span id="days">0</span>Days</div>
+        <div><span id="hours">0</span>Hours</div>
+        <div><span id="minutes">0</span>Minutes</div>
+        <div><span id="seconds">0</span>Seconds</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
